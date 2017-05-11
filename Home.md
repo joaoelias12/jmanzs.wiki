@@ -2,7 +2,7 @@
 # SISTEMA ACADÊMICO
 
 ### CADASTRO
-1. [Cadastrar turma](Cadastrar_turma)
+1. [Cadastrar turma](https://github.com/joaoelias12/jmanzs/wiki/Cadastro-de-turma)
 2. 
 ### DESCRIÇÃO
 {descrição}
