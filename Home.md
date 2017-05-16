@@ -5,16 +5,30 @@
 1. [Cadastrar turma](https://github.com/joaoelias12/jmanzs/wiki/Cadastro-de-turma)
 2. [Cadastrar aluno](Cadastrar_aluno)
 3. [Cadastrar Professor](Cadastrar_Professor)
+4. [Cadastrar disciplina](Cadastrar_disciplina)
 
-### ALTERAÇÕES
-1. [Alterar disciplina de turma](Disciplina_turma)
-2. [Alterar professor de turma](Professor_turma)
-3. [Alterar aluno de turma](Aluno_turma) 
+### ACADÊMICO
+1. [Enturmar aluno](Enturmar_aluno)
+2. [Transferir aluno](Transferir_aluno)
+3. [Digitar notas das avaliações](Digitar_avaliação) 
+4. [Digitar notas dos trabalho]Digitar_trabalho
+5. [Consultar notas](Consultar_nota)
+6. [Consultar agenda das avaliações](Consultar_avaliação)
+7. [Agendar avaliação](Agendar_avaliação)
 
-### EXCLUSÕES
-1. [Excluir aluno](Excluir_aluno)
-2. [Excluir professor](Excluir_professor)
-3. [Excluir turma](Excluir_turma)
+### FINANCEIRO
+1. [Gerar mensalidade](Gerar_mensalidade)
+2. [Imprimir carnê](Imprimir_carnê) 
+3. [Enviar carnê por e-mail](carnê_email)
+4. [Consolidar extrato bancário](Extrato_bancário)
+5. [Cancelar mensalidade](Cancelar_mensalidade)
+6. [Efetuar pagamento de mensalidade](Pagamento_mensal)
+7. [Imprimir recibo de pagamento](Recibo_pagamento)
+8. [Negociar mensalidade em atraso(Mensalidade_atraso)
+9. [Consultar extrato financeiro](Extrato_financeiro)
 
-### MENSALIDADES
-1. [Consular mensalidades atrasadas](Mensalidade_atrasada)
+### RELATÓRIOS
+1. [Ficha financeira do aluno](Ficha_aluno)
+2. [Ficha acadêmica do aluno](Ficha_acadêmica)
+3. [Relação de alunos por turma](Relação_turma)
+4. [Extrato financeiro de mensalidades](Extrato_mensal)
