@@ -11,7 +11,7 @@
 1. [Enturmar aluno](Enturmar_aluno)
 2. [Transferir aluno](Transferir_aluno)
 3. [Digitar notas das avaliações](Digitar_avaliação) 
-4. [Digitar notas dos trabalho]Digitar_trabalho
+4. [Digitar notas dos trabalho](Digitar_trabalho)
 5. [Consultar notas](Consultar_nota)
 6. [Consultar agenda das avaliações](Consultar_avaliação)
 7. [Agendar avaliação](Agendar_avaliação)
@@ -24,7 +24,7 @@
 5. [Cancelar mensalidade](Cancelar_mensalidade)
 6. [Efetuar pagamento de mensalidade](Pagamento_mensal)
 7. [Imprimir recibo de pagamento](Recibo_pagamento)
-8. [Negociar mensalidade em atraso(Mensalidade_atraso)
+8. [Negociar mensalidade em atraso](Mensalidade_atraso)
 9. [Consultar extrato financeiro](Extrato_financeiro)
 
 ### RELATÓRIOS
