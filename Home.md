@@ -6,6 +6,7 @@
 2. [Cadastrar aluno](Cadastrar_aluno)
 3. [Cadastrar Professor](Cadastrar_Professor)
 4. [Cadastrar disciplina](Cadastrar_disciplina)
+5. [Cadastrar responsável](Cadastrar_responsável)
 
 ### ACADÊMICO
 1. [Enturmar aluno](Enturmar_aluno)
