@@ -12,7 +12,7 @@
 
 ### PRÉ-CONDIÇÕES
 1. [Cadastro aluno](Cadastrar_aluno)
-2. [Cadastro turma](Cadastrar_de_turma)
+2. [Cadastro turma](Cadastro_de_turma)
 
 ### FLUXO PRINCIPAL
 1. {O usuário acessa a tela de enturmação}
