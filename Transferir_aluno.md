@@ -45,5 +45,6 @@
 ### REGRAS DE NEGÓCIO
 **(RN1)** {Validar limite máximo de alunos)
 - Sistema não permite transferir aluno em uma turma cujo o limite tenha sido alcançado
+
 **(RN2)** {Validar protocolo}
 - Sistema não permite transferir aluno se o protocolo estiver incorreto 
