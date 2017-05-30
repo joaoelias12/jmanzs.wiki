@@ -29,6 +29,8 @@
 **{Turma excedida com o limite de alunos)**
 1. {Sistema valida a regra de negócio RN1}
 2. {Sistema exibe em tela: Turma com limite de alunos excedido!}
+
+
 **{Protocolo incorreto}**
 1. {Sistema valida a regra de negócio RN2}
 2. {Sistema exibe em tela: Não é possível realizar a transferência do aluno, protocolo incorreto!}
