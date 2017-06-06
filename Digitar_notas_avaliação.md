@@ -8,7 +8,7 @@
 
 ### ATORES
 1. {Professor} 
-2. {}
+
 
 ### PRÉ-CONDIÇÕES
 1. [Cadastrar professor](Cadastrar_professor)
@@ -37,9 +37,11 @@
 
 ### ESTRUTURA DE DADOS
 **{Estrutura 1}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+1. {Data}
+2. {Turma}
+3. {Avaliação}
+4. {Nota} 
 
 ### REGRAS DE NEGÓCIO
-**(RN1)** {Regra de negócio 1)
+**(RN1)** {Validar nota fora do padrão}
+- O sistema não permite que notas acima de 10 ou abaixo de 0 sejam lançadas.
