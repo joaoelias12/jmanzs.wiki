@@ -10,8 +10,8 @@
 1. {Professor}
 
 ## PRE CONDIÇÕES
-1. {Cadastro professor}[Cadastrar_professor] 
-2. {Cadastro turma} 
+1. {Cadastro professor}[Cadastrar_Professor] 
+2. {Cadastro turma}[Cadastro-de-turma] 
 
 ### FLUXO PRINCIPAL
 1. {Usuário clica na opção agendar avaliação}
