@@ -24,7 +24,7 @@
 8. {Sistema exibe mensagem: Avaliação agendada}
 
 ### FLUXOS ALTERNATIVOS
-**(Cancelar avaliação)
+**(Cancelar avaliação)**
 1. {Usuário seleciona a opção agendar avaliação}
 2. {Sistema exibe para o professor avaliações já agendadas e as datas referentes}
 3. {Professor clica na avaliação agendada desejada}
@@ -33,7 +33,7 @@
 6. {Usuário clica em ok e sistema exibe mensagem: Agendamento cancelado!}
 
 ### ESTRUTURA DE DADOS
-**(Estrutura 1)
+**(Estrutura 1)**
 1. {Dia}
 2. {Mês}
 3. {Ano}
