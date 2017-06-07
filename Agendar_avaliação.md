@@ -41,4 +41,5 @@
 5. {Recado}
 
 ### REGRAS DE NEGÓCIO
-(RN1)(Regra de negócio 1)
+**(RN1)**(Validar avaliação duplicada)
+- O sistema não permite que o usuário agende a mesma avaliação em dias diferentes, ou a mesma avaliação no mesmo dia
